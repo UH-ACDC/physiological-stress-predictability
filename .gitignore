@@ -53,3 +53,11 @@ rsconnect/
 src/*.o
 src/*.so
 src/*.dll
+
+# macOS system files
+.DS_Store
+
+# Generated analysis results
+/Results/Descriptive-Analysis/
+/Results/Temporal-Predictability/
+/Results/validation-report.csv
