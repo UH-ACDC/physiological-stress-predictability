@@ -1,0 +1,5 @@
+Min_Complete_Phys_Epochs,Horizon_Min,Model,AUROC
+4,30,PhysiologyCurrent,.615
+4,30,PhysiologyTrajectory,.556
+6,30,PhysiologyCurrent,.609
+6,30,PhysiologyTrajectory,.605

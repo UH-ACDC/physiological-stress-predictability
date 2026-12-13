@@ -1,0 +1,50 @@
+Variable,Description,Unit_or_values,Used_in_analysis,Notes
+Participant,Participant pseudonym / grouping identifier,identifier,yes,Not a model predictor; participant folds and longitudinal grouping.
+Date,Supplied study-date grouping field,date,yes,Retained as supplied for daily calibration and continuity checks; not recomputed from Time.
+Time,"Epoch timestamp, supplied without timezone offset",YYYY-MM-DD HH:MM:SS,yes,Five-minute epoch time; original parser conventions retained. Not a model predictor.
+Day,Study-day type,WD1; WD2; CD; ND,yes,"Standard workday 1/2, critical workday, non-workday."
+subDC,Legacy study field; definition not documented for this analysis,not documented,no,Included in the dataset; not used by these scripts.
+Period,Time-of-day category,Morning = AM; Afternoon = PM,yes,The two nonmissing values match AM/PM in the eligible data.
+Profession,Occupational group code,HP; SP,no,Emergency-care / special-police groups; not a model predictor.
+Age,Participant age,years,yes,Numeric context predictor.
+Gender,Recorded gender,M; F,no,Excluded from models due to cohort imbalance.
+BMI,Body mass index,kg/m^2,yes,Numeric context predictor.
+HR,Epoch mean heart rate,beats/min,derived,Used to recompute normalized HR; raw HR not a separate predictor.
+RR,Mean RR interval,ms,yes,Epoch physiology predictor.
+Cadence,Cadence measurement,unit not documented for this analysis,no,Not used by these scripts.
+Speed,Speed measurement,unit not documented for this analysis,no,Not used by these scripts.
+PNSindex,Kubios parasympathetic nervous system index,dimensionless,yes,Epoch physiology predictor.
+SNSindex,Kubios sympathetic nervous system index,dimensionless,yes,Epoch physiology predictor; >1 defines Stress.
+Stressindex,Kubios stress index (Baevsky-derived),index,yes,Epoch physiology predictor.
+HR_Baseline,Daily heart-rate reference assessment,beats/min,derived,One finite value per participant/study date; mean across available days is used.
+HR_Normalized,Legacy normalized heart-rate field,beats/min,recomputed,Input column is replaced by HR minus participant mean daily HR baseline in script 02.
+Activity_ML4,Reconciled activity label,Driving; Work; NonWork; PA; Unknown; Sleep,yes,Driving/Work/NonWork are the eligible behavioral context classes.
+Sleep_Time,Legacy sleep-duration field,unit not documented for this analysis,no,Not used by these scripts.
+PA_Percent,Legacy physical-activity percentage field,definition/scale not documented for this analysis,no,Not used by these scripts.
+PA_Intensity,Legacy physical-activity intensity field,definition/scale not documented for this analysis,no,Not used by these scripts.
+PA_Activity,Physical-activity eligibility label,Sedentary; missing,yes,Valid stress labels are limited to sedentary or driving epochs.
+NHR_Stress,Legacy normalized-HR stress-state label,S; NS,no,Not the outcome used in this manuscript.
+NHR_S,Legacy stress-related summary field,definition/unit not documented for this analysis,no,Not used by these scripts.
+NHR_NS,Legacy stress-related summary field,definition/unit not documented for this analysis,no,Not used by these scripts.
+NHR_0_2SD,Legacy stress-related summary field,definition/unit not documented for this analysis,no,Not used by these scripts.
+SNS_Stress,SNS-defined physiological stress-state label,S; NS; missing,yes,S = SNSindex > 1; NS = otherwise valid; missing not imputed.
+SNS_S,Legacy stress-related summary field,definition/unit not documented for this analysis,no,Not used by these scripts.
+SNS_NS,Legacy stress-related summary field,definition/unit not documented for this analysis,no,Not used by these scripts.
+SNSindexThreshold,Recorded SNS-index threshold,1; missing,audit,Threshold used to define stress labels; labels correspond to the recorded threshold.
+N_MD,Legacy questionnaire field,definition/scale not documented for this analysis,no,Not used by these scripts.
+N_PD,Legacy questionnaire field,definition/scale not documented for this analysis,no,Not used by these scripts.
+N_TD,Legacy questionnaire field,definition/scale not documented for this analysis,no,Not used by these scripts.
+N_P,Legacy questionnaire field,definition/scale not documented for this analysis,no,Not used by these scripts.
+N_E,Legacy questionnaire field,definition/scale not documented for this analysis,no,Not used by these scripts.
+N_F,Legacy questionnaire field,definition/scale not documented for this analysis,no,Not used by these scripts.
+Rec_Detachment,Legacy recovery questionnaire detachment field,scoring not documented for this analysis,no,Not used by these scripts.
+Rec_Relaxation,Legacy recovery questionnaire relaxation field,scoring not documented for this analysis,no,Not used by these scripts.
+Rec_Mastery,Legacy recovery questionnaire mastery field,scoring not documented for this analysis,no,Not used by these scripts.
+Rec_Control,Legacy recovery questionnaire control field,scoring not documented for this analysis,no,Not used by these scripts.
+Rec_Mean,Legacy recovery questionnaire mean field,scoring not documented for this analysis,no,Not used by these scripts.
+Extraversion,Big Five extraversion score,scale not documented for this analysis,yes,Numeric context predictor.
+Agreeableness,Big Five agreeableness score,scale not documented for this analysis,yes,Numeric context predictor.
+Conscientiousness,Big Five conscientiousness score,scale not documented for this analysis,yes,Numeric context predictor.
+Neuroticism,Big Five neuroticism score,scale not documented for this analysis,yes,Numeric context predictor.
+Openness,Big Five openness score,scale not documented for this analysis,yes,Numeric context predictor.
+Kids,Recorded children indicator,Yes; No,no,Not used by these scripts.

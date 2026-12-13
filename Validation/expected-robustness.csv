@@ -1,0 +1,7 @@
+Horizon_Min,Contrast,N_Assignments,Mean_Delta,Min_Delta,Max_Delta,N_Positive
+5,PreOnsetTrajectory_added_to_CurrentPhys,6,-.019,-.036,-.011,0
+10,PreOnsetTrajectory_added_to_CurrentPhys,6,-.020,-.038,-.008,0
+15,PreOnsetTrajectory_added_to_CurrentPhys,6,.010,.002,.019,6
+20,PreOnsetTrajectory_added_to_CurrentPhys,6,.014,-.010,.033,5
+25,PreOnsetTrajectory_added_to_CurrentPhys,6,.053,.034,.069,6
+30,PreOnsetTrajectory_added_to_CurrentPhys,6,.065,.058,.075,6

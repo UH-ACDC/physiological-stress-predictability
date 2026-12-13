@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying manuscript and the original STREL dataset publication when using these materials."
+title: "Temporal Predictability of Physiological Stress in Everyday Life: Reproducibility Materials"
+type: software
+authors:
+  - family-names: Nartey
+    given-names: Faustina Mley
+    affiliation: "Affective & Data Computing Lab (ACDC), Department of Computer Science, University of Houston"
+  - family-names: Rott
+    given-names: Corinna
+    affiliation: "Maastricht University; University of Antwerp; ETH Zurich"
+  - family-names: Pavlidis
+    given-names: Ioannis
+    affiliation: "Affective & Data Computing Lab (ACDC), Department of Computer Science, University of Houston"
+contact:
+  - family-names: Pavlidis
+    given-names: Ioannis
+    email: ipavlidis@uh.edu
+    affiliation: "Affective & Data Computing Lab (ACDC), Department of Computer Science, University of Houston"
+repository-code: "https://github.com/UH-ACDC/physiological-stress-predictability"
+keywords:
+  - physiological stress
+  - wearable sensing
+  - stress forecasting
+  - episode persistence
+  - STREL II
