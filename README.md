@@ -35,7 +35,7 @@ physiological-stress-predictability/
 
 ## Dataset
 
-`Data/STREL-II.csv` contains 34,310 rows and 49 columns from 47 participants. Among 22,202 eligible five-minute epochs, 10,069 are classified as Stress and 12,133 as No Stress. There are 1,044 confirmed No Stress-to-Stress transitions from 46 participants. The remaining unlabeled epochs preserve temporal alignment and physiological history. The analyses use the entire CSV in its distributed row order.
+`Data/STREL-II.csv` contains 34,310 rows and 23 columns from 47 participants. The distributed file is a column subset of the broader STREL II study dataset, retaining all variables required for the accompanying analyses and the gender and profession fields used to describe the cohort. No records, retained values, or temporal fields were changed. Among 22,202 eligible five-minute epochs, 10,069 are classified as Stress and 12,133 as No Stress. There are 1,044 confirmed No Stress-to-Stress transitions from 46 participants. The remaining unlabeled epochs preserve temporal alignment and physiological history. The analyses use the entire CSV in its distributed row order.
 
 Physiological stress states are defined using the Sympathetic Nervous System (SNS) Index computed by Kubios: Stress if the index exceeds 1, and No Stress for the remaining valid epochs. Eligible epochs are sedentary or driving. Missing labels are not imputed. Script 02 recomputes normalized HR from the participant's mean of daily HR reference measurements. The `Date` and `Time` fields are retained as recorded in the analysis dataset; see the data documentation for their interpretation.
 

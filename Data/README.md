@@ -8,7 +8,7 @@ The study was conducted by Maastricht University, with the study protocol design
 
 STREL II comprises longitudinal physiological and contextual observations from 47 participants: 14 emergency-care leaders and 33 special-police leaders. Participants were monitored for up to four days, representing two standard working days (WD1 and WD2), a critical working day (CD), and a non-working day (ND).
 
-The dataset contains 34,310 records and 49 variables. Of these records, 22,202 five-minute epochs meet the eligibility criteria for the physiological stress analysis reported in the accompanying article.
+The distributed analysis dataset contains 34,310 records and 23 variables. It is a column subset of the broader STREL II study dataset and includes all variables required by the accompanying analyses, plus gender and profession for verifying the cohort description. No records, retained values, or temporal fields were changed. Of these records, 22,202 five-minute epochs meet the eligibility criteria for the physiological stress analysis reported in the accompanying article.
 
 ## Files
 

@@ -64,7 +64,7 @@ d <- fread("Data/STREL-II.csv", na.strings = c("", "NA", "N/A"),
 valid <- d[SNS_Stress %in% c("S", "NS") &
            (PA_Activity %in% "Sedentary" | Activity_ML4 %in% "Driving")]
 add("Dataset", "Rows", 34310, nrow(d))
-add("Dataset", "Columns", 49, ncol(d))
+add("Dataset", "Columns", 23, ncol(d))
 add("Dataset", "Participants", 47, uniqueN(d$Participant))
 add("Dataset", "Valid epochs", 22202, nrow(valid))
 add("Dataset", "Stress epochs", 10069, sum(valid$SNS_Stress == "S"))
